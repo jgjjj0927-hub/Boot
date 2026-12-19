@@ -1,0 +1,9 @@
+[FD.WORMBIOS]
+BaseAddress   = 0xFF000000
+Size          = 0x00100000
+
+[FV.DXEFV]
+FvNameGuid    = 8f0f1b7a-4c2d-4e9a-9a3b-1a2b3c4d5e6f
+BlockSize     = 0x1000
+
+INF wormbios/wormbios.inf
